@@ -25,13 +25,25 @@ The project provides an end-to-end framework to securely test futures trading st
 
 ## 3. Setup & Installation
 
-### Step 1: Install Dependencies
-Open your terminal inside the project root directory and run:
+### Step 1: Clone the Repository
+Clone the repository using Git:
+```bash
+git clone https://github.com/Asterioxer/trade_bot.git
+```
+
+### Step 2: Navigate to the Project Directory
+Change your directory to the project folder:
+```bash
+cd trade_bot
+```
+
+### Step 3: Install Dependencies
+Install the required external packages inside your python environment:
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 2: Configure Environment Variables
+### Step 4: Configure Environment Variables
 Copy the template environment file to `.env`:
 ```bash
 cp .env.example .env
